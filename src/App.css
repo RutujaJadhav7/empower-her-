@@ -1,0 +1,620 @@
+/* =========================================
+   EMPOWERHER CONNECT - GLOBAL APP STYLES
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fff8f2;
+  color: #222;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* =========================================
+   COMMON
+========================================= */
+
+.page-container {
+  min-height: 100vh;
+  background: #fff8f2;
+}
+
+.back-button {
+  border: none;
+  background: transparent;
+  color: #c4145a;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 8px 0;
+}
+
+.back-button.white {
+  color: white;
+}
+
+/* =========================================
+   PAGE BANNER
+========================================= */
+
+.page-banner {
+  background: #c4145a;
+  color: white;
+  padding: 28px 6%;
+}
+
+.page-banner h1 {
+  margin: 18px 0 8px;
+  font-size: 36px;
+}
+
+.page-banner p {
+  margin: 0;
+  font-size: 18px;
+}
+
+/* =========================================
+   SCHEME LIST
+========================================= */
+
+.scheme-list {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 25px;
+}
+
+.scheme-list-card {
+  background: white;
+  border: 1px solid #f4d7e4;
+  border-radius: 25px;
+  padding: 28px;
+  margin-bottom: 20px;
+
+  display: flex;
+  align-items: center;
+  gap: 25px;
+
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.scheme-icon {
+  font-size: 48px;
+}
+
+.scheme-info {
+  flex: 1;
+}
+
+.scheme-info h2 {
+  margin: 0 0 8px;
+  font-size: 25px;
+}
+
+.scheme-info p {
+  margin: 0;
+  color: #64748b;
+  font-size: 18px;
+}
+
+.view-button {
+  border: none;
+  background: transparent;
+  color: #c4145a;
+  font-weight: bold;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* =========================================
+   SCHEME DETAILS
+========================================= */
+
+.scheme-detail-header {
+  max-width: 850px;
+  margin: 35px auto 20px;
+  padding: 30px;
+  text-align: center;
+}
+
+.big-icon {
+  font-size: 70px;
+}
+
+.scheme-detail-header h1 {
+  font-size: 38px;
+  color: #c4145a;
+  margin: 10px 0;
+}
+
+.scheme-detail-header p {
+  font-size: 20px;
+  color: #64748b;
+}
+
+.listen-button,
+.apply-button {
+  background: #c4145a;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 30px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.listen-button:hover,
+.apply-button:hover {
+  background: #a80f4b;
+}
+
+.detail-card {
+  max-width: 850px;
+  margin: 20px auto;
+  background: white;
+  border-radius: 22px;
+  padding: 25px 30px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.detail-card h2 {
+  color: #c4145a;
+  margin-top: 0;
+}
+
+.detail-card p {
+  font-size: 18px;
+  color: #475569;
+}
+
+/* =========================================
+   ELIGIBILITY
+========================================= */
+
+.eligibility-box {
+  max-width: 850px;
+  margin: 30px auto 60px;
+  background: #fff0f6;
+  border: 2px solid #f5c5dc;
+  border-radius: 25px;
+  padding: 30px;
+  text-align: center;
+}
+
+.eligibility-box h2 {
+  color: #c4145a;
+}
+
+.question-number {
+  color: #64748b;
+}
+
+.eligibility-box h3 {
+  font-size: 23px;
+  margin: 25px 0;
+}
+
+.yes-no-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.yes-no-buttons button {
+  min-width: 140px;
+  padding: 16px 25px;
+  border-radius: 15px;
+  border: none;
+  background: #c4145a;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.yes-no-buttons button:hover {
+  background: #a80f4b;
+}
+
+.result-box {
+  padding: 10px;
+}
+
+.result-box h3 {
+  color: #c4145a;
+}
+
+.apply-text {
+  color: #475569;
+  font-size: 17px;
+  margin-top: 20px;
+}
+
+/* =========================================
+   LEARNING PAGE
+========================================= */
+
+.learning-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 42px 25px 70px;
+}
+
+/* Intro card */
+
+.learning-intro-card {
+  background: white;
+  border-radius: 28px;
+  padding: 38px 36px;
+  margin-bottom: 32px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.learning-intro-card h2 {
+  margin: 0 0 14px;
+  color: #c4145a;
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.learning-intro-card p {
+  margin: 0;
+  color: #52708f;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+/* Filters */
+
+.filter-buttons {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 36px;
+  flex-wrap: wrap;
+}
+
+.filter-buttons button {
+  padding: 14px 32px;
+  border-radius: 30px;
+  border: 1px solid #f0b7d0;
+  background: white;
+  color: #c4145a;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.filter-buttons button:hover {
+  background: #fff0f6;
+}
+
+.filter-buttons button.active {
+  background: #c4145a;
+  color: white;
+  border-color: #c4145a;
+}
+
+/* Learning cards */
+
+.learning-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.learning-card {
+  background: white;
+  border: 1px solid #f4d7e4;
+  border-radius: 26px;
+  padding: 32px;
+
+  min-height: 400px;
+
+  display: flex;
+  flex-direction: column;
+
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.learning-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Learning icon */
+
+.learning-icon {
+  height: 90px;
+  display: flex;
+  align-items: center;
+  font-size: 58px;
+  margin-bottom: 8px;
+}
+
+/* Level badge */
+
+.level-badge {
+  display: inline-block;
+  align-self: flex-start;
+
+  background: #fff0f6;
+  color: #c4145a;
+
+  border-radius: 20px;
+  padding: 8px 17px;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  margin-bottom: 20px;
+}
+
+/* Card title */
+
+.learning-card h2 {
+  margin: 0 0 10px;
+  font-size: 27px;
+  color: #172033;
+  line-height: 1.3;
+}
+
+/* Category */
+
+.learning-card h3 {
+  margin: 0 0 16px;
+  color: #c4145a;
+  font-size: 19px;
+}
+
+/* Description */
+
+.learning-card p {
+  margin: 0 0 25px;
+  color: #52708f;
+  font-size: 18px;
+  line-height: 1.55;
+  flex: 1;
+}
+
+/* Watch button */
+
+.watch-button {
+  width: 100%;
+
+  border: none;
+  border-radius: 14px;
+
+  background: #c4145a;
+  color: white;
+
+  padding: 14px 20px;
+
+  font-size: 17px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.watch-button:hover {
+  background: #a80f4b;
+  transform: translateY(-1px);
+}
+
+/* =========================================
+   VIDEO MODAL
+========================================= */
+
+.video-modal {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.75);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 25px;
+
+  z-index: 9999;
+}
+
+.video-modal-content {
+  position: relative;
+
+  width: min(900px, 95vw);
+
+  background: white;
+
+  border-radius: 20px;
+
+  padding: 55px 20px 20px;
+
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+
+  overflow: hidden;
+}
+
+/* YouTube iframe */
+
+.video-modal-content iframe {
+  display: block;
+
+  width: 100%;
+  min-height: 500px;
+
+  border: none;
+
+  border-radius: 12px;
+}
+
+/* Close button */
+
+.close-video {
+  position: absolute;
+
+  top: 12px;
+  right: 15px;
+
+  border: none;
+
+  background: #c4145a;
+  color: white;
+
+  border-radius: 20px;
+
+  padding: 8px 16px;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  z-index: 2;
+}
+
+.close-video:hover {
+  background: #a80f4b;
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 900px) {
+
+  .learning-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 700px) {
+
+  .page-banner {
+    padding: 22px;
+  }
+
+  .page-banner h1 {
+    font-size: 28px;
+  }
+
+  .scheme-list {
+    padding: 0 15px;
+  }
+
+  .scheme-list-card {
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .scheme-icon {
+    font-size: 38px;
+  }
+
+  .scheme-info h2 {
+    font-size: 20px;
+  }
+
+  .scheme-info p {
+    font-size: 15px;
+  }
+
+  .view-button {
+    font-size: 15px;
+  }
+
+  .scheme-detail-header {
+    padding: 20px;
+  }
+
+  .scheme-detail-header h1 {
+    font-size: 30px;
+  }
+
+  .detail-card,
+  .eligibility-box {
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+
+  .yes-no-buttons {
+    flex-direction: column;
+  }
+
+  .yes-no-buttons button {
+    width: 100%;
+  }
+
+  /* Learning mobile */
+
+  .learning-content {
+    padding: 25px 15px 50px;
+  }
+
+  .learning-intro-card {
+    padding: 25px 20px;
+    border-radius: 22px;
+  }
+
+  .learning-intro-card h2 {
+    font-size: 25px;
+  }
+
+  .learning-intro-card p {
+    font-size: 17px;
+  }
+
+  .filter-buttons {
+    gap: 10px;
+  }
+
+  .filter-buttons button {
+    padding: 11px 22px;
+    font-size: 16px;
+  }
+
+  .learning-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .learning-card {
+    min-height: auto;
+    padding: 25px;
+  }
+
+  .learning-card h2 {
+    font-size: 24px;
+  }
+
+  .learning-card p {
+    font-size: 17px;
+  }
+
+  .video-modal {
+    padding: 10px;
+  }
+
+  .video-modal-content {
+    width: 100%;
+    padding: 50px 10px 10px;
+  }
+
+  .video-modal-content iframe {
+    min-height: 250px;
+  }
+
+}
