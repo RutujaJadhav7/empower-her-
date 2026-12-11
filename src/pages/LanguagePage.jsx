@@ -350,6 +350,21 @@ function LanguagePage() {
               {t("continue")} →
             </button>
 
+            <p style={{ marginTop: "18px", color: "#55708f" }}>
+              Already have an account?{" "}
+              <span
+                onClick={() => navigate("/login")}
+                style={{
+                  color: "#c8145a",
+                  fontWeight: "bold",
+                  cursor: "pointer",
+                  textDecoration: "underline"
+                }}
+              >
+                Login
+              </span>
+            </p>
+
           </div>
 
           <div className="language-footer">

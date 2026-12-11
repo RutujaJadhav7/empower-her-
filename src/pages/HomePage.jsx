@@ -20,6 +20,11 @@ function HomePage() {
     navigate("/");
   };
 
+  const handleLogout = () => {
+    localStorage.removeItem("isRegistered");
+    navigate("/login", { replace: true });
+  };
+
   const exploreCards = [
     {
       icon: "📚",
@@ -617,13 +622,22 @@ function HomePage() {
 
             </div>
 
-            <button
-              className="language-button"
-              onClick={goToLanguage}
-            >
-              🌐{" "}
-              {languageNames[currentLanguage]}
-            </button>
+            <div style={{ display: "flex", gap: "10px" }}>
+              <button
+                className="language-button"
+                onClick={goToLanguage}
+              >
+                🌐{" "}
+                {languageNames[currentLanguage]}
+              </button>
+
+              <button
+                className="language-button"
+                onClick={handleLogout}
+              >
+                🚪 Logout
+              </button>
+            </div>
 
           </div>
 

@@ -1,0 +1,210 @@
+/* =========================================
+   LEARNING TOPIC PAGE (new)
+========================================= */
+
+.topic-wrapper {
+  max-width: 820px;
+  margin: 30px auto;
+  padding: 0 20px 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.topic-card {
+  background: white;
+  border: 1px solid #f4d7e4;
+  border-radius: 25px;
+  padding: 28px;
+  box-shadow: 0 6px 20px rgba(196, 20, 90, 0.06);
+}
+
+.topic-card h2 {
+  margin: 0 0 14px;
+  color: #c4145a;
+  font-size: 24px;
+}
+
+.topic-question {
+  font-size: 22px;
+  font-weight: bold;
+  color: #1f2937;
+  margin: 0 0 18px;
+  line-height: 1.4;
+}
+
+.answer-buttons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.answer-button {
+  flex: 1;
+  min-width: 160px;
+  padding: 14px 18px;
+  border-radius: 999px;
+  border: 2px solid #f4a9c6;
+  background: white;
+  color: #c4145a;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.answer-button:hover,
+.answer-button.selected {
+  background: #c4145a;
+  color: white;
+  border-color: #c4145a;
+}
+
+.answer-reply {
+  margin-top: 18px;
+  background: #fff1f7;
+  border-left: 5px solid #c4145a;
+  border-radius: 12px;
+  padding: 14px 18px;
+  color: #7a1040;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.topic-paragraph {
+  font-size: 19px;
+  line-height: 1.8;
+  color: #374151;
+  margin: 0;
+}
+
+.key-points {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.key-points li {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #374151;
+}
+
+.key-number {
+  flex: 0 0 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #c4145a;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.try-card {
+  background: #fff8e6;
+  border: 1px solid #f6d98a;
+}
+
+.try-card h2 {
+  color: #9a6700;
+}
+
+.topic-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.learned-button {
+  width: 100%;
+  border: 2px solid #c4145a;
+  border-radius: 14px;
+  background: white;
+  color: #c4145a;
+  padding: 14px 20px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.learned-button:hover:not(:disabled) {
+  background: #fff1f7;
+}
+
+.learned-button.done {
+  background: #e8f7ee;
+  color: #1c7c3c;
+  border-color: #9bd8b0;
+  cursor: default;
+}
+
+.congrats-box {
+  background: #e8f7ee;
+  border-radius: 14px;
+  padding: 14px 18px;
+  color: #1c7c3c;
+  font-size: 18px;
+  text-align: center;
+}
+
+.topic-fade {
+  animation: topicFadeIn 0.4s ease;
+}
+
+@keyframes topicFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Used on the learning list page */
+
+.progress-text {
+  margin: 0 0 18px;
+  color: #c4145a;
+  font-weight: bold;
+  font-size: 17px;
+}
+
+.learned-badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #e8f7ee;
+  color: #1c7c3c;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .topic-card {
+    padding: 20px;
+  }
+
+  .topic-card h2 {
+    font-size: 21px;
+  }
+
+  .topic-question {
+    font-size: 20px;
+  }
+
+  .topic-paragraph {
+    font-size: 17px;
+  }
+}

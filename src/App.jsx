@@ -8,6 +8,7 @@ import RegisterPage from "./pages/RegisterPage";
 import LoginPage from "./pages/LoginPage";
 import HomePage from "./pages/HomePage";
 import LearningPage from "./pages/LearningPage";
+import LearningTopicPage from "./pages/LearningTopicPage";
 import BusinessIdeasPage from "./pages/BusinessIdeasPage";
 import SchemesPage from "./pages/SchemesPage";
 import SchemeDetailsPage from "./pages/SchemeDetailsPage";
@@ -99,6 +100,16 @@ function App() {
           element={
             <ProtectedRoute>
               <LearningPage />
+            </ProtectedRoute>
+          }
+        />
+
+        {/* Learning topic (question + lesson + video) */}
+        <Route
+          path="/learning/:id"
+          element={
+            <ProtectedRoute>
+              <LearningTopicPage />
             </ProtectedRoute>
           }
         />
