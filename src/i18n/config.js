@@ -5,7 +5,7 @@ const resources = {
   en: {
     translation: {
       // APP
-      appName: "EmpowerHer Connect",
+      appName: "HerUnnati",
       tagline: "Learn • Grow • Empower",
 
       // NAVIGATION
@@ -197,7 +197,7 @@ const resources = {
       listenToAnswer: "Listen to answer",
 
       voiceWelcome:
-        "Hello! I am your EmpowerHer Connect assistant. How can I help you?",
+        "Hello! I am your HerUnnati assistant. How can I help you?",
 
       voiceSchemes:
         "You can explore government schemes such as PM-KISAN, Ayushman Bharat, PM Ujjwala Yojana and PM Awas Yojana.",

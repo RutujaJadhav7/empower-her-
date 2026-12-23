@@ -9,6 +9,6 @@ public class HelloController {
 
     @GetMapping("/api/hello")
     public String sayHello() {
-        return "Welcome to EmpowerHer Connect Backend!";
+        return "Welcome to HerUnnati Backend!";
     }
 }

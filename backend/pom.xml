@@ -12,12 +12,12 @@
         <relativePath/>
     </parent>
 
-    <groupId>com.empowerher</groupId>
-    <artifactId>empowerher-backend</artifactId>
+    <groupId>com.HerUnnati</groupId>
+    <artifactId>HerUnnati-backend</artifactId>
     <version>0.0.1-SNAPSHOT</version>
 
-    <name>empowerher-backend</name>
-    <description>EmpowerHer Connect Backend</description>
+    <name>HerUnnati-backend</name>
+    <description>HerUnnati Backend</description>
 
     <properties>
         <java.version>23</java.version>

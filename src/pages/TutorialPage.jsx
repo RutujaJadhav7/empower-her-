@@ -4,11 +4,11 @@ import { useNavigate } from "react-router-dom";
 
 const tutorialContent = {
   en: {
-    welcome: "Welcome to EmpowerHer Connect!",
+    welcome: "Welcome to HerUnnati!",
     subtitle: "Learn. Grow. Empower Yourself.",
     steps: [
       {
-        title: "Welcome to EmpowerHer Connect",
+        title: "Welcome to HerUnnati",
         description:
           "This platform helps women discover learning opportunities, explore government schemes, start small businesses and understand their rights.",
         icon: "🌸",
@@ -22,7 +22,7 @@ const tutorialContent = {
       {
         title: "Explore the Home Page",
         description:
-          "The home page helps you find all the services available on EmpowerHer Connect. Tap the icons to explore different sections of the website.",
+          "The home page helps you find all the services available on HerUnnati. Tap the icons to explore different sections of the website.",
         icon: "🏠",
       },
       {
@@ -65,11 +65,11 @@ const tutorialContent = {
   },
 
   kn: {
-    welcome: "EmpowerHer Connect ಗೆ ಸ್ವಾಗತ!",
+    welcome: "HerUnnati ಗೆ ಸ್ವಾಗತ!",
     subtitle: "ಕಲಿಯಿರಿ. ಬೆಳೆಯಿರಿ. ಸ್ವಾವಲಂಬಿಗಳಾಗಿ.",
     steps: [
       {
-        title: "EmpowerHer Connect ಗೆ ಸ್ವಾಗತ",
+        title: "HerUnnati ಗೆ ಸ್ವಾಗತ",
         description:
           "ಈ ವೇದಿಕೆಯು ಮಹಿಳೆಯರಿಗೆ ಕಲಿಕೆಯ ಅವಕಾಶಗಳು, ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು, ಸಣ್ಣ ಉದ್ಯಮಗಳು ಮತ್ತು ಮಹಿಳೆಯರ ಹಕ್ಕುಗಳ ಬಗ್ಗೆ ತಿಳಿಯಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
         icon: "🌸",
@@ -83,7 +83,7 @@ const tutorialContent = {
       {
         title: "ಮುಖಪುಟವನ್ನು ಅನ್ವೇಷಿಸಿ",
         description:
-          "ಮುಖಪುಟದಲ್ಲಿ EmpowerHer Connect ನ ಎಲ್ಲಾ ಸೇವೆಗಳನ್ನು ಕಾಣಬಹುದು. ವಿವಿಧ ವಿಭಾಗಗಳನ್ನು ತೆರೆಯಲು ಐಕಾನ್‌ಗಳನ್ನು ಒತ್ತಿರಿ.",
+          "ಮುಖಪುಟದಲ್ಲಿ HerUnnati ನ ಎಲ್ಲಾ ಸೇವೆಗಳನ್ನು ಕಾಣಬಹುದು. ವಿವಿಧ ವಿಭಾಗಗಳನ್ನು ತೆರೆಯಲು ಐಕಾನ್‌ಗಳನ್ನು ಒತ್ತಿರಿ.",
         icon: "🏠",
       },
       {
@@ -113,7 +113,7 @@ const tutorialContent = {
       {
         title: "ಧ್ವನಿ ಸಹಾಯಕ",
         description:
-          "ಮೈಕ್ರೋಫೋನ್ ಬಳಸಿ ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳನ್ನು ಕೇಳಿ ಮತ್ತು ಉತ್ತರಗಳನ್ನು ಪಡೆಯಿರಿ. ಈಗ ನೀವು EmpowerHer Connect ಬಳಸಲು ಸಿದ್ಧರಾಗಿದ್ದೀರಿ!",
+          "ಮೈಕ್ರೋಫೋನ್ ಬಳಸಿ ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳನ್ನು ಕೇಳಿ ಮತ್ತು ಉತ್ತರಗಳನ್ನು ಪಡೆಯಿರಿ. ಈಗ ನೀವು HerUnnati ಬಳಸಲು ಸಿದ್ಧರಾಗಿದ್ದೀರಿ!",
         icon: "🎤",
       },
     ],
@@ -126,11 +126,11 @@ const tutorialContent = {
   },
 
   hi: {
-    welcome: "EmpowerHer Connect में आपका स्वागत है!",
+    welcome: "HerUnnati में आपका स्वागत है!",
     subtitle: "सीखें। आगे बढ़ें। आत्मनिर्भर बनें।",
     steps: [
       {
-        title: "EmpowerHer Connect में आपका स्वागत है",
+        title: "HerUnnati में आपका स्वागत है",
         description:
           "यह प्लेटफॉर्म महिलाओं को सीखने के अवसर, सरकारी योजनाएँ, छोटे व्यवसाय और अपने अधिकारों के बारे में जानकारी देता है।",
         icon: "🌸",
@@ -144,7 +144,7 @@ const tutorialContent = {
       {
         title: "होम पेज देखें",
         description:
-          "होम पेज पर आपको EmpowerHer Connect की सभी सुविधाएँ मिलेंगी। अलग-अलग सेवाओं को देखने के लिए उनके आइकन पर क्लिक करें।",
+          "होम पेज पर आपको HerUnnati की सभी सुविधाएँ मिलेंगी। अलग-अलग सेवाओं को देखने के लिए उनके आइकन पर क्लिक करें।",
         icon: "🏠",
       },
       {
@@ -174,7 +174,7 @@ const tutorialContent = {
       {
         title: "वॉइस असिस्टेंट",
         description:
-          "माइक्रोफोन का उपयोग करके अपने सवाल पूछें और जवाब प्राप्त करें। अब आप EmpowerHer Connect का उपयोग करने के लिए तैयार हैं!",
+          "माइक्रोफोन का उपयोग करके अपने सवाल पूछें और जवाब प्राप्त करें। अब आप HerUnnati का उपयोग करने के लिए तैयार हैं!",
         icon: "🎤",
       },
     ],
@@ -187,11 +187,11 @@ const tutorialContent = {
   },
 
   mr: {
-    welcome: "EmpowerHer Connect मध्ये आपले स्वागत आहे!",
+    welcome: "HerUnnati मध्ये आपले स्वागत आहे!",
     subtitle: "शिका. प्रगती करा. स्वावलंबी व्हा.",
     steps: [
       {
-        title: "EmpowerHer Connect मध्ये स्वागत आहे",
+        title: "HerUnnati मध्ये स्वागत आहे",
         description:
           "हे व्यासपीठ महिलांना शिक्षणाच्या संधी, सरकारी योजना, छोटे व्यवसाय आणि महिलांचे अधिकार यांची माहिती देते.",
         icon: "🌸",
@@ -205,7 +205,7 @@ const tutorialContent = {
       {
         title: "मुख्यपृष्ठ पाहा",
         description:
-          "मुख्यपृष्ठावर EmpowerHer Connect च्या सर्व सुविधा उपलब्ध आहेत. वेगवेगळ्या सेवा पाहण्यासाठी त्यांच्या चिन्हांवर क्लिक करा.",
+          "मुख्यपृष्ठावर HerUnnati च्या सर्व सुविधा उपलब्ध आहेत. वेगवेगळ्या सेवा पाहण्यासाठी त्यांच्या चिन्हांवर क्लिक करा.",
         icon: "🏠",
       },
       {
@@ -235,7 +235,7 @@ const tutorialContent = {
       {
         title: "व्हॉइस असिस्टंट",
         description:
-          "मायक्रोफोन वापरून तुमचे प्रश्न विचारा आणि उत्तरे मिळवा. आता तुम्ही EmpowerHer Connect वापरण्यासाठी तयार आहात!",
+          "मायक्रोफोन वापरून तुमचे प्रश्न विचारा आणि उत्तरे मिळवा. आता तुम्ही HerUnnati वापरण्यासाठी तयार आहात!",
         icon: "🎤",
       },
     ],

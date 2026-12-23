@@ -34,7 +34,7 @@ function RegisterPage() {
   const content = {
     en: {
       title: "Create Your Account",
-      subtitle: "Join EmpowerHer Connect and start your journey.",
+      subtitle: "Join HerUnnati and start your journey.",
       username: "Choose Username",
       password: "Create Password",
       confirm: "Confirm Password",
